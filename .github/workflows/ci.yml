@@ -1,4 +1,3 @@
-
 name: Static Website CI
 # Trigger the workflow
 on:
